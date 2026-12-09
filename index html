@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASGHAR AI PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#081426;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:25px;background:#101f35}
+.logo{font-size:28px;color:#e8bd60;font-weight:bold}
+p{line-height:1.8;color:#c6d0df}
+main{max-width:650px;margin:auto;padding:20px}
+.hero{text-align:center;padding:35px 5px}
+h1,h2{color:#e8bd60}
+button{background:#e8bd60;color:#081426;border:0;padding:14px 22px;border-radius:10px;font-weight:bold;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:#172943;padding:18px;border-radius:12px;text-align:center}
+.item h3{color:#e8bd60}
+.chat{background:#172943;padding:18px;border-radius:14px;margin-top:25px}
+input{width:100%;padding:14px;margin:12px 0;background:#081426;color:white;border:1px solid #68788d;border-radius:8px;font-size:16px}
+footer{text-align:center;padding:25px;color:#c6d0df}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ASGHAR AI PRO</div>
+<p>BY ASGHAR STUDIO</p>
+</header>
+<main>
+<div class="hero">
+<h1>خوش آمدید!</h1>
+<p>آپ کا ہر کام، ایک ہی AI اسسٹنٹ کے ساتھ!</p>
+<button onclick="document.getElementById('chat').scrollIntoView()">AI سے بات کریں</button>
+</div>
+<h2 style="text-align:center">ہماری سہولیات</h2>
+<div class="grid">
+<div class="item">📚<h3>تعلیم</h3><p>ٹیسٹ اور پڑھائی</p></div>
+<div class="item">🎨<h3>ڈیزائن</h3><p>لوگو اور پوسٹر</p></div>
+<div class="item">🎬<h3>AI ویڈیو</h3><p>ویڈیو پرامپٹس</p></div>
+<div class="item">🏏<h3>کرکٹ نیوز</h3><p>کھیلوں کی معلومات</p></div>
+<div class="item">💻<h3>پروگرامنگ</h3><p>کمپیوٹر اور کوڈنگ</p></div>
+<div class="item">🌍<h3>ترجمہ</h3><p>زبانوں کا ترجمہ</p></div>
+</div>
+<div class="chat" id="chat">
+<h2>ASGHAR AI CHAT</h2>
+<p>اپنا سوال لکھیں:</p>
+<input id="question" placeholder="یہاں سوال لکھیں">
+<button onclick="ask()">سوال بھیجیں</button>
+<p id="answer">حقیقی AI سروس جلد شامل ہوگی۔</p>
+</div>
+</main>
+<footer>ASGHAR AI PRO © 2026<br>Created by Asghar Studio ❤️</footer>
+<script>
+function ask(){
+let q=document.getElementById('question').value.trim();
+if(!q){alert('اپنا سوال لکھیں');return;}
+document.getElementById('answer').innerText='آپ کا سوال موصول ہوگیا۔ حقیقی AI کنکشن اگلے مرحلے میں شامل ہوگا۔';
+}
+</script>
+</body>
+</html>
